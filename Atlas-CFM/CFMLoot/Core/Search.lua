@@ -91,7 +91,7 @@ function AtlasCFM.SearchLib.Search(Text, callback)
         AtlasCFMCharDB.SearchResult = results
     else
         -- Fallback if DataIndex is missing (should not happen)
-        PrintA("Error: AtlasCFM.DataIndex.FindItems not found.")
+        PrintA("Erreur : AtlasCFM.DataIndex.FindItems est introuvable.")
     end
 
     AtlasCFMLoot_InvalidateCategorizedList("SearchResult")

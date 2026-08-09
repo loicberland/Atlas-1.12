@@ -1130,7 +1130,7 @@ function AtlasCFM.LootBrowserUI.UpdateItemButton(button, itemData)
 		if itemName then
 			nameFS:SetText("|c" .. hex .. itemName)
 		else
-			nameFS:SetText("|c" .. hex .. "Item " .. tostring(button.itemID))
+			nameFS:SetText("|c" .. hex .. "Objet " .. tostring(button.itemID))
 		end
 	end
 
@@ -1338,7 +1338,7 @@ function AtlasCFM.LootBrowserUI.CreateLoadingFrame(frameName, parentFrame, debug
 	end
 	loadingFrame:Show()
 	if debugName then
-		PrintA("AtlasCFMLoot: show " .. debugName .. " spinner")
+		PrintA("AtlasCFMLoot : affichage de l'indicateur " .. debugName)
 	end
 end
 
@@ -1353,7 +1353,7 @@ function AtlasCFM.LootBrowserUI.HideLoadingFrame(frameName, debugName)
 	if loadingFrame then
 		loadingFrame:Hide()
 		if debugName then
-			PrintA("AtlasCFMLoot: hide " .. debugName .. " spinner")
+			PrintA("AtlasCFMLoot : masquage de l'indicateur " .. debugName)
 		end
 	end
 end

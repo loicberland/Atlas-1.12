@@ -15,6 +15,16 @@
 	<Include file="enUS\MapData.lua"/>
 	<Include file="enUS\QuestData.lua"/>
 
+	<Include file="frFR\Core.lua"/>
+	<Include file="frFR\MapData.lua"/>
+	<Include file="frFR\Zones.lua"/>
+	<Include file="frFR\Bosses.lua"/>
+	<Include file="frFR\Classes.lua"/>
+	<Include file="frFR\Factions.lua"/>
+	<Include file="frFR\Spells.lua"/>
+	<Include file="frFR\ItemSets.lua"/>
+	<Include file="frFR\QuestData.lua"/>
+
 	<Include file="deDE\Core.lua"/>
 	<Include file="deDE\MapData.lua"/>
 	<Include file="deDE\Zones.lua"/>

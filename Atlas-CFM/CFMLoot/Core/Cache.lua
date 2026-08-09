@@ -189,7 +189,7 @@ function AtlasCFM.LootCache.CacheAllItems(dataSource, callback)
     -- If timers are unavailable, fallback to force cache synchronously
     if not AtlasCFM.Timer or not AtlasCFM.Timer.Start then
         if not AtlasCFMLOOT_DEBUG_FALLBACK_CACHE_REPORTED then
-            PrintA("AtlasCFM.Timer not found, using fallback force cache")
+            PrintA("AtlasCFM.Timer est introuvable, utilisation du cache de secours forcé")
             AtlasCFMLOOT_DEBUG_FALLBACK_CACHE_REPORTED = true
         end
         local m = table.getn(uncachedItems)

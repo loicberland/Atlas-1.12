@@ -1010,7 +1010,7 @@ function AtlasCFM.Interactions.NavButton_OnClick()
 	AtlasCFMLootScrollBarScrollBar:SetValue(0)
 
 	if not this or not this.lootpage then
-		return PrintA("NavButton_OnClick: out - no this or lootpage")
+		return PrintA("NavButton_OnClick : impossible de continuer, des paramètres internes sont absents")
 	end
 
 	-- Handle "Back" button to parent menu (case insensitive + fallback from title)

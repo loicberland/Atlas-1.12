@@ -19,8 +19,8 @@ end
 --- Debug function to check loaded translations
 ---
 function AtlasCFM.Localization:DebugPrint()
-    DEFAULT_CHAT_FRAME:AddMessage("|cff00ff00AtlasCFM Localization Debug:|r")
-    DEFAULT_CHAT_FRAME:AddMessage("Current Locale: " .. tostring(self.currentLocale))
+    DEFAULT_CHAT_FRAME:AddMessage("|cff00ff00Diagnostic de localisation AtlasCFM :|r")
+    DEFAULT_CHAT_FRAME:AddMessage("Langue actuelle : " .. tostring(self.currentLocale))
 
     for name, data in pairs(self.namespaces) do
         local enCount = 0
@@ -31,7 +31,7 @@ function AtlasCFM.Localization:DebugPrint()
         if data.current then
             for _ in pairs(data.current) do curCount = curCount + 1 end
         end
-        DEFAULT_CHAT_FRAME:AddMessage(string.format("  - %s: enUS=%d, current=%d", name, enCount, curCount))
+        DEFAULT_CHAT_FRAME:AddMessage(string.format("  - %s : enUS=%d, actuelle=%d", name, enCount, curCount))
     end
 end
 
@@ -39,7 +39,7 @@ function AtlasCFM.Localization:DebugMissing(limit)
     local frame = DEFAULT_CHAT_FRAME
     local out = function(msg) if frame then frame:AddMessage(msg) else PrintA(msg) end end
     limit = tonumber(limit) or 40
-    out("|cff00ff00AtlasCFM Missing Keys:|r " .. tostring(self.currentLocale))
+    out("|cff00ff00Clés AtlasCFM manquantes :|r " .. tostring(self.currentLocale))
     for name, ns in pairs(self.namespaces) do
         local missing = {}
         local en = ns.enUS or {}
@@ -47,7 +47,7 @@ function AtlasCFM.Localization:DebugMissing(limit)
         for k, _ in pairs(en) do
             if cur[k] == nil then table.insert(missing, k) end
         end
-        out("  " .. name .. ": missing=" .. tostring(table.getn(missing)))
+        out("  " .. name .. " : manquantes=" .. tostring(table.getn(missing)))
         if table.getn(missing) > 0 then
             local list = {}
             local n = math.min(limit, table.getn(missing))

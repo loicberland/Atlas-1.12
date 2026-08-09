@@ -173,7 +173,7 @@ local MapPoints = {
 
 local function OpenAtlasPage(key)
     if not key or not AtlasCFM.InstanceData[key] then
-        PrintA("Key not found: " .. tostring(key))
+        PrintA("Clé introuvable : " .. tostring(key))
         return
     end
 
@@ -199,7 +199,7 @@ local function OpenAtlasPage(key)
             end
         end
     end
-    PrintA("Key not found in DropDowns: " .. tostring(key))
+    PrintA("Clé introuvable dans les menus déroulants : " .. tostring(key))
 end
 
 local function ResetPinState(pin)

@@ -32,12 +32,12 @@ local Colors = AtlasCFM.Colors
 ---
 function AtlasCFM.Quest.OnItemEnter(itemIndex)
     if not itemIndex then
-        return PrintA("AtlasCFM.Quest.OnItemEnter failed itemIndex!")
+        return PrintA("Échec d'AtlasCFM.Quest.OnItemEnter : indice d'objet manquant !")
     end
     local frame = this
     -- Get the frame that triggered this event
     if not frame then
-        return PrintA("AtlasCFM.Quest.OnItemEnter failed frame and name!")
+        return PrintA("Échec d'AtlasCFM.Quest.OnItemEnter : cadre ou nom manquant !")
     end
     -- Get current quest data
     local instance = AtlasCFM.QCurrentInstance
@@ -88,11 +88,11 @@ end
 ---
 function AtlasCFM.Quest.OnItemClick(mouseButton, itemIndex)
     if not itemIndex then
-        return PrintA("AtlasCFM.Quest.OnItemClick failed itemIndex!")
+        return PrintA("Échec d'AtlasCFM.Quest.OnItemClick : indice d'objet manquant !")
     end
     local frame = this
     if not frame then
-        return PrintA("AtlasCFM.Quest.OnItemClick failed frame or name!")
+        return PrintA("Échec d'AtlasCFM.Quest.OnItemClick : cadre ou nom manquant !")
     end
     -- Get current quest data
     local instance = AtlasCFM.QCurrentInstance
@@ -216,10 +216,10 @@ end
 --- @usage Called automatically when quest button is clicked
 ---
 function AtlasCFM.Quest.OnQuestClick(questIndex, button)
-    if not questIndex then return PrintA("AtlasCFM.Quest.OnQuestClick without questIndex.") end
+    if not questIndex then return PrintA("AtlasCFM.Quest.OnQuestClick : indice de quête manquant.") end
     AtlasCFM.QCurrentQuest = questIndex
     if not AtlasCFM.Quest.UI or not AtlasCFM.Quest.UI.InsideAtlasFrame then
-        return PrintA("AtlasCFM.Quest.OnQuestClick: Quest UI not fully loaded.")
+        return PrintA("AtlasCFM.Quest.OnQuestClick : interface des quêtes incomplètement chargée.")
     end
 
     -- Handle Right Click - Show in pfQuest
@@ -410,7 +410,7 @@ end
 ---
 function AtlasCFM.Quest.OnQuestFrameShow()
     if not AtlasCFM.Quest.UI_Main then
-        return PrintA("AtlasCFM.Quest.OnQuestFrameShow: Quest UI not fully loaded.")
+        return PrintA("AtlasCFM.Quest.OnQuestFrameShow : interface des quêtes incomplètement chargée.")
     end
 
     if AtlasCFM.isHorde then
@@ -464,7 +464,7 @@ end
 ---
 function AtlasCFM.Quest.OnAllianceClick()
     if not AtlasCFM.Quest.UI_Main then
-        return PrintA("AtlasCFM.Quest.OnAllianceClick: Quest UI not fully loaded.")
+        return PrintA("AtlasCFM.Quest.OnAllianceClick : interface des quêtes incomplètement chargée.")
     end
     AtlasCFM.isHorde = false
     AtlasCFM.Faction = "Alliance"
@@ -483,7 +483,7 @@ end
 ---
 function AtlasCFM.Quest.OnHordeClick()
     if not AtlasCFM.Quest.UI_Main then
-        return PrintA("AtlasCFM.Quest.OnHordeClick: Quest UI not fully loaded.")
+        return PrintA("AtlasCFM.Quest.OnHordeClick : interface des quêtes incomplètement chargée.")
     end
     AtlasCFM.isHorde = true
     AtlasCFM.Faction = "Horde"

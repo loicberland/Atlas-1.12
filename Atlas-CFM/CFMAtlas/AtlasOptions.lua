@@ -161,10 +161,10 @@ function AtlasCFM.OptionsCursorCoordsOnClick()
     if AtlasMapOverlay then
         if AtlasCFMOptions.AtlasCursorCoords then
             AtlasMapOverlay:Show()
-            PrintA("Cursor coordinates on map enabled")
+            PrintA("Coordonnées du curseur sur la carte activées")
         else
             AtlasMapOverlay:Hide()
-            PrintA("Cursor coordinates on map disabled")
+            PrintA("Coordonnées du curseur sur la carte désactivées")
         end
     end
     if AtlasCFMOptionCursorCoords then
@@ -217,7 +217,7 @@ end
 ---
 function AtlasCFM.OptionsInit()
     if not AtlasCFMOptions then
-        PrintA("Failed to initialize local references.")
+        PrintA("Échec de l'initialisation des références locales.")
         return
     end
 
