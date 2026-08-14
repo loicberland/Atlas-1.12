@@ -120,7 +120,7 @@ AtlasCFM.Localization:RegisterNamespace("UI", "frFR", {
     --************************************************
     ["Currently Equipped"] = "Actuellement équipé",
     ["Rank Pattern"] = " %a+ %d+$",
-    ["Options"] = "Possibilités",
+    ["Options"] = "Options",
     ["Search"] = "Chercher",
     ["Clear"] = "Effacer",
     ["Demons"] = "Démons",
